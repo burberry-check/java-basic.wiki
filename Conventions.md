@@ -91,6 +91,14 @@ test("abcdefegadfeijpojp",
 )
 ~~~
 ## 명명 규칙
+|구분 |설명|
+|--|--|
+|Pascalcase|Upper Camel Case라고도 하며 첫글자가 대문자고 단어별 구분시 대문자로 작성한다 ex)PascalCase|
+|Camelcase|낙타법이라고 하는 표기법이다 첫글자가 소문자로 시작하고 단어별 구분시 대문자로 작성한다 ex)camelCase
+|Snakecase|단어사이를 '_' 구분하는방법이다 ex)snake_case
+|Hungarian notation|헝가리안 표기법이라고하는 방법이다 이름앞에 변수타입을 넣어서 사용한다 ex) String strDisplayName;
+
+
 1. Class
     - 파스칼 표기법을 따른다
     - 명사 
