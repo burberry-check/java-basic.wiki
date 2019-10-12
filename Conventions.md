@@ -99,7 +99,23 @@ test("abcdefegadfeijpojp",
 |Hungarian notation|헝가리안 표기법이라고하는 방법이다 이름앞에 변수타입을 넣어서 사용한다 ex) String strDisplayName;
 
 
-1. Class
-    - 파스칼 표기법을 따른다
-    - 명사 
-    ex)
+1. 클래스
+  - 명사를 사용한다
+  - 단어가 조합되는 경우 명사+명사 형식으로 파스칼 표기법을 사용한다.
+  ex) CodeHelper, DisplayController 
+  - 추상클래스, 인터페이스의 경우 접두어를 간혹 붙이는 경우도 있다
+    ex) AbController, AbstractController, IfContoller
+  - 자바 네이티브 코드중에 예외인 케이스도 있다
+    ex)Runnable
+
+2. 메소드
+- 동사를 사용한다.
+- 단어가 조합되는 경우 동사+명사 형식으로 카멜 표기법을 사용한다.
+ex) getName(), getAge()
+
+3. 필드
+- 명사를 사용한다.
+- 단어가 조합되는 경우 명사+명사 카멜 표기법을  사용한다.
+ex) versionName, versionCode
+
+
