@@ -21,6 +21,10 @@
 ## 3. 들여쓰기, 중괄호
 소스코드를 작성하는데 있어 가독성을 높이기 위해 반드시 지켜야된다.
 여러가지 컨벤션들이 있지만 오라클에서 정리된 컨벤션과 구글스타일 가이드 등 기타 커뮤니티에서도 의견이 많이 갈리는 부분이다.
+
+> 옛날 옛적엔 모니터 안에 메서드 하나 로직이 들어 갈 수 있도록 짜야 했다고들 한다 그로인한 제약상황들도 많이 생겨났다고...
+> *기술이 좋아진 요즘에는 의미가 있나?*
+
 1. 들여쓰기 
   - 공백 4칸, 공백 2칸, 탭 등 프로젝트의 표준을 따르면 된다.
 2. 중괄호
@@ -36,11 +40,13 @@ if ("check".equals(shirt)) {
     System.out.println("패알못");
 }
 ~~~
--  for 문
+-  for 문 & if문 중첩
 ~~~
 List<String> valueList = getValueList();
-for (String value : valueList) {
-    System.out.println(value);
+if (valueList != null && valueList.size() > 0) {
+    for (String value : valueList) {
+        System.out.println(value);
+    }
 }
 ~~~
  - try ~ catch 문  
@@ -52,7 +58,38 @@ try {
     e.printStackTrace();
 }
 ~~~
+3. 줄 나누기 (가독성이 좋은방향으로 작성)
+ - 객체 체인형식 (build패턴)
+~~~
+StirngBuffer sb = new StringBuffer();
+sb.append("a")
+  .append("b")
+  .append("c");
+~~~
 
+- String
+~~~
+String str = "str1"
+           + "str2"
+           + "str3"
+           + "str4";
+~~~
+- 메서드 파라미터가 긴 경우(선언부)
+~~~
+public void test(String value1, 
+					String value2,
+					String value3,
+					String value4) throw Exception{
+}
+~~~
+- 메서드 파리미터가 긴 경우(호출부)
+~~~
+test("abcdefegadfeijpojp",
+	 "test!!!!!!!!!!!!!",
+	 "3"
+	 "동해물과 백두산이 마르고 닳도록"
+)
+~~~
 ## 명명 규칙
 1. Class
     - 파스칼 표기법을 따른다
