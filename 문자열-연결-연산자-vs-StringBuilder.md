@@ -1,5 +1,5 @@
 # StringBuilder
-String은 불변객체(immutable)
+String은 불변객체(immutable)  
 문자열 연결연산자(+)로 n개를 잇는 시간은 n 제곱에 비례 함
 
 ```java
@@ -7,8 +7,13 @@ String은 불변객체(immutable)
 String a = 'a';
 String b = 'b';
 
-// a,b 내용을 모두 복사
+// 문자열 연결 연산자 - String은 새로운 값을 할당할 때마다 새로 생성
 String c = a + b;
+
+// StringBuilder - 메모리에 append 하는 방식으로 인스턴스를 직접 생성하지 않음
+StringBuilder d = new StringBuilder();
+d.append(a);
+d.append(b);
 
 ```
 
