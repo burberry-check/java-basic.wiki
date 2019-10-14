@@ -33,6 +33,14 @@ Object a = 20;
 int b = (int) a;
 ```
 
+```java
+// Number 클래스 : 숫자와 관련된 래퍼클래스들의 추상클래스
+public final class Integer extends Number implements Comparable<Integer> {
+     ...생략...
+     private final int value;
+     ...생략...
+}
+```
 
 ### 문제점
 
@@ -60,3 +68,22 @@ public class Sum {
     }
 }
 ```
+
+
+# autoBoxing & autoUnboxing (박싱 & 언박싱)
+
+JDK 1.5 이상 오토박싱 오토 언박싱 기능 사용
+```java
+// Auto Boxing
+Integer a = 3; // 내부적으로는 Integer a = new Integer(3); 으로 변환하여 동작
+Object o = 3; //마찬가지로 Object o = new Integer(3); 으로 동작하여 다형성 적용
+
+// Auto unBoxing
+Integer a = new Integer(3);
+int i = a; //내부적으로 int i = a.intValue(); 로 바뀌어 동작
+
+```
+
+
+참조 : https://dololak.tistory.com/43 
+이펙티브 자바
