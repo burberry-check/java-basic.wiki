@@ -1,6 +1,9 @@
 ### 1주차 
   - [Hello World](https://github.com/burberry-check/java-basic/wiki/1%EC%9E%A5-Hello-World)
   - [변수](https://github.com/burberry-check/java-basic/wiki/2%EC%9E%A5-%EB%B3%80%EC%88%98)
+  - [연산자](https://github.com/burberry-check/java-basic/wiki/3%EC%9E%A5-%EC%97%B0%EC%82%B0%EC%9E%90)
+  - [조건문과 반복문](https://github.com/burberry-check/java-basic/wiki/4%EC%9E%A5-%EC%A1%B0%EA%B1%B4%EB%AC%B8%EA%B3%BC-%EB%B0%98%EB%B3%B5%EB%AC%B8)
+  - [배열](https://github.com/burberry-check/java-basic/wiki/5%EC%9E%A5-%EB%B0%B0%EC%97%B4(%EC%99%80-String-class))
 ### Chapter 1-5  
   - [example](https://github.com/burberry-check/java-basic/wiki/example)
 ### 심화과정
