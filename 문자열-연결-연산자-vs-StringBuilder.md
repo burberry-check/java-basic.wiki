@@ -2,7 +2,7 @@
 
 String은 두가지 생성 방식 존재
 1. new 연산자를 이용한 방식 -> Heap 영역에 존재
-2. 리터럴을 이용한 방식 -> String.intern() -> String constant pool 영역에 존재
+2. 리터럴을 이용한 방식 -> String.intern() -> Heap 영역 내부 String constant pool 영역에 존재
 
 ```java
 String test = "test";
