@@ -7,8 +7,8 @@ String은 두가지 생성 방식 존재
 ```java
 String test = "test";
 
-System.out.println(test == "test");
-System.out.println(test == new String("test"));
+System.out.println(test == "test"); // true
+System.out.println(test == new String("test")); // false
 ```
 new 연산자를 통해 String을 생성하게 되면 heap영역에 존재하게 되고 리터럴을 이용할 경우에는 String Constant Pool에 존재
 리터럴로 선언할 경우 내부적으로 String의 intern() 메서드 호출
