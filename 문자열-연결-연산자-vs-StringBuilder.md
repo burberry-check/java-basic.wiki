@@ -23,8 +23,8 @@ String은 불변객체(immutable)
 
 ```java
 
-String a = 'a';
-String b = 'b';
+String a = "a";
+String b = "b";
 
 // 문자열 연결 연산자 - String은 새로운 값을 할당할 때마다 새로 생성
 String c = a + b;
