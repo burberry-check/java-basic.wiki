@@ -1,3 +1,22 @@
+# String.intern
+
+String은 두가지 생성 방식 존재
+1. new 연산자를 이용한 방식 -> Heap 영역에 존재
+2. 리터럴을 이용한 방식 -> String constant pool 영역에 존재
+
+```java
+String test = "test";
+
+System.out.println(test == "test");
+System.out.println(test == new String("test"));
+```
+new 연산자를 통해 String을 생성하게 되면 heap영역에 존재하게 되고 리터럴을 이용할 경우에는 String Constant Pool에 존재
+리터럴로 선언할 경우 내부적으로 String의 intern() 메서드 호출
+
+String Constant Pool 에 존재하는지 검색하며 만약 있다면 그 주소값을 반환하고 없다면 String Constrant Pool 에 넣고 새로운 주소값을 반환
+
+참조 : https://hoit89.tistory.com/entry/String-Stringintern-String-poolequals
+
 # StringBuilder
 String은 불변객체(immutable)  
 문자열 연결연산자(+)로 n개를 잇는 시간은 n 제곱에 비례 함
