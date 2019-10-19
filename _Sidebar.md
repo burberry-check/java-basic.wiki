@@ -5,7 +5,7 @@
   - [조건문과 반복문](https://github.com/burberry-check/java-basic/wiki/4%EC%9E%A5-%EC%A1%B0%EA%B1%B4%EB%AC%B8%EA%B3%BC-%EB%B0%98%EB%B3%B5%EB%AC%B8)
   - [배열](https://github.com/burberry-check/java-basic/wiki/5%EC%9E%A5-%EB%B0%B0%EC%97%B4(%EC%99%80-String-class))
 ### 심화과정
-  - Class Diagram
+  - [Class Diagram](https://github.com/burberry-check/java-basic/wiki/Class-Diagram)
   - [Java 컨벤션](https://github.com/burberry-check/java-basic/wiki/Conventions)
   - [Boxing & Unboxing](https://github.com/burberry-check/java-basic/wiki/Boxing-&-Unboxing)
   - [문자열 연결 연산자 vs StringBuilder](https://github.com/burberry-check/java-basic/wiki/%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%97%B0%EA%B2%B0-%EC%97%B0%EC%82%B0%EC%9E%90-vs-StringBuilder)
