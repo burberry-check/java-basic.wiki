@@ -26,3 +26,6 @@ Unified Modeling Laguage 약자로 소프웨어를 설계 할때 다이어그램
  - State Machine Diagram
  - Use Case Diagram
  - Intergration Diagram
+# 클래스 다이어그램
+객체지향 모델링의 클래스간 관계를 표현 하는 다이어그램이다.
+1. 클래스 표기법
