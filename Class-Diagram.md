@@ -1,8 +1,9 @@
+
 # 모델링 이란?
 모델링이란 모델을 만드는 작업으로서 현실 세계를 단순화시켜 표현하는 기법이다
 일반적으로 소프트웨어 개발시 아래와 같은 프로세스로 진행 하게 되는데 분석과 설계단계에서 나오는 산출물로 모델들이 나오게되고 이모델들의 형태는 다이어그램, 명세서, 프로토타입등 기법에 따라 다양하게 나올 수 있다
 
-기획 -> 분석 -> 설계 -> 구현 -> 테스트 -> 유지보수
+> **기획 -> 분석 -> 설계 -> 구현 -> 테스트 -> 유지보수**
 
 모델링을 함으로써 얻을 수 있는 기대효과는 다음과 같다.
 1. 개발대상 시스템을 가시화시킬 수 있다.
@@ -28,5 +29,65 @@ Unified Modeling Laguage 약자로 소프웨어를 설계 할때 다이어그램
  - Intergration Diagram
 # 클래스 다이어그램
 객체지향 모델링의 클래스간 관계를 표현 하는 다이어그램이다.
-1. 클래스 표기법  
-![uml1](https://user-images.githubusercontent.com/7065267/67160352-c359f600-f38a-11e9-9ddc-a06bd8f23206.PNG)
+## 1. 클래스 표기법  
+![uml1](https://user-images.githubusercontent.com/7065267/67160352-c359f600-f38a-11e9-9ddc-a06bd8f23206.PNG)  
+
+그림과 같이 클래스명, 속성, 행위로 구성되어 있고 이와같이 상세하게 표현하여 설계할 수도 있고 클래스의 관계의 집중하여 클래스명만을 이용해 설계도 가능하다.  
+
+
+**접근제어자**  
+
+|표기|설명  |
+|--|--|
+|  +|public  |
+|  -|private  |
+|  #|protected  |
+|  ~|package(default)  |
+
+
+
+### 속성- 클래스의 속성은 아래와 같은 순서로 표기하며 초기값은 선택적으로 지정 가능하다.  
+`접근제어자 속성명: 데이터 타입`  
+`접근제어자 속성명: 데이터 타입 = 초기값`
+
+### 행위 - 클래스의 행위는 아래와 같은 순서로 표기한다
+`접근제어자 행위명(매개변수): 데이터 타입` 
+ 
+위 그림을 코드로 작성한다면 다음과 같다.
+~~~
+public class Shirt {
+    public String name;
+    protected String color;
+    private int size;
+    private boolean check = false;
+    private String material = "cotton";
+
+    public void putOn(){}
+
+    public void takeOff(){}
+
+    public String getName() {
+        return name;
+    }
+
+    public String getMaterial() {
+        return material;
+    }
+
+    public String getColor() {
+        return color;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+
+    public int getSize() {
+        return size;
+    }
+
+    public void setSize(int size) {
+        this.size = size;
+    }
+}
+~~~
