@@ -28,4 +28,5 @@ Unified Modeling Laguage 약자로 소프웨어를 설계 할때 다이어그램
  - Intergration Diagram
 # 클래스 다이어그램
 객체지향 모델링의 클래스간 관계를 표현 하는 다이어그램이다.
-1. 클래스 표기법
+1. 클래스 표기법  
+![uml1](https://user-images.githubusercontent.com/7065267/67160352-c359f600-f38a-11e9-9ddc-a06bd8f23206.PNG)
