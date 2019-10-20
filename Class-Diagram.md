@@ -1,1 +1,28 @@
-## Class Diagram
+# 모델링 이란?
+모델링이란 모델을 만드는 작업으로서 현실 세계를 단순화시켜 표현하는 기법이다
+일반적으로 소프트웨어 개발시 아래와 같은 프로세스로 진행 하게 되는데 분석과 설계단계에서 나오는 산출물로 모델들이 나오게되고 이모델들의 형태는 다이어그램, 명세서, 프로토타입등 기법에 따라 다양하게 나올 수 있다
+
+기획 -> 분석 -> 설계 -> 구현 -> 테스트 -> 유지보수
+
+모델링을 함으로써 얻을 수 있는 기대효과는 다음과 같다.
+1. 개발대상 시스템을 가시화시킬 수 있다.
+2. 개발대상 시스템에 대해 명세화시킬 수 있다. 
+3. 개발대상 시스템에 구축에대한 틀을 마련할수 있다.
+
+# UML 이란? 
+Unified Modeling Laguage 약자로 소프웨어를 설계 할때 다이어그램 형태로 표현하고 객체지향 모델링의 대한 표준언어로 시스템 개발시 시각화된 설계 산출물로 남길 수 있다.
+
+## UML 다이어그램의 종류
+### 구조 다이어그램(Structure Diagram)
+ - Profile Diagram
+ - Class Diagram
+ - Object Diagram
+ - Composite Structure Diagram
+ - Deployment Diagram
+ - Component Diagram
+ - Package Diagram
+### 행위 다이어그램(Behavior Diagram)
+ - Activity Diagram
+ - State Machine Diagram
+ - Use Case Diagram
+ - Intergration Diagram
