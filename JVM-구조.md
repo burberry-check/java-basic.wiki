@@ -4,7 +4,8 @@ Java Byte Code 를 실행할 수 있는 프로세스 가상 머신
 1. CPU나 운영체제(플랫폼)의 종류와 무관하게 실행이 가능
 2. Garbage collection을 수행하여 메모리관리를 해줌
 
-Todo Img...
+![JVM](https://user-images.githubusercontent.com/40424153/67309593-196b9c80-f537-11e9-981d-7721c1c910cf.png)
+
 
 ## **1. Class Loader** 
 
@@ -44,6 +45,8 @@ class interface method field static valuable byte code 등을 보관
 
 ### **4.2 heap Area**
 
+![heap Area](https://user-images.githubusercontent.com/40424153/67309482-e923fe00-f536-11e9-98f3-5afd9fe1f848.png)
+
 동적으로 할당하여 사용하는 메모리 영역 
 new 연산자를 사용하여 객체를 동적으로 생성 
 > Method Area에 로드된 클래스만 생성 가능 
@@ -76,6 +79,8 @@ Method 의 정보, Local Valuable, Argument 등의 연산 중 발생되는 임�
 ## GC(Garbage Collector)가 일어나는 과정 
 
 GC는 Minor GC, Major GC 로 나뉜다. 
+
+![heap Area](https://user-images.githubusercontent.com/40424153/67309482-e923fe00-f536-11e9-98f3-5afd9fe1f848.png)
 
 - Minor Gc: New 영역에서 일어나는 GC
 
