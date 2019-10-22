@@ -127,6 +127,19 @@ public class Shirt {
 인터페이스는 기본적으로 기능이 미구현 되어있다 인터페이스를 implements 하는 클래스는 해당 명세를 실체화 하는 관계가된다.  
 ![Realization](https://user-images.githubusercontent.com/7065267/67292433-f4b6fb00-f51d-11e9-9733-1bf21d9b3193.jpg)  
 2-3. 의존(Dependecy)  
+클래스의 참조가 메서드 인자, 멤버변수, 생성 등 메소드 안에서 잠시 참조하고 유지기간이 짧은 관계  
+![dependency](https://user-images.githubusercontent.com/7065267/67302467-e2dc5480-f52b-11e9-88d6-b5afa6dd43c9.jpg) 
+~~~
+     /**
+     * 방으로 이동
+     * */
+    @Override
+    public void moveRoom(Room room) throws Exception {
+        clothesList = room.getObjects();
+        System.out.println("방에가서 옷을 가지고 나옴");
+        Thread.sleep(1000);
+    }
+~~~
 2-4. 연관(Association)  
 연관관계는 클래스들 간에 요구하는 행위를 사용하는 관계를 의미  
 ![assocication](https://user-images.githubusercontent.com/7065267/67299391-968f1580-f527-11e9-9ff0-e5b46d1afb55.jpg)  
