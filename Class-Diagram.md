@@ -126,9 +126,9 @@ public class Shirt {
 2-2. 실체화(Realization)  
 인터페이스는 기본적으로 기능이 미구현 되어있다 인터페이스를 implements 하는 클래스는 해당 명세를 실체화 하는 관계가된다.  
 ![Realization](https://user-images.githubusercontent.com/7065267/67292433-f4b6fb00-f51d-11e9-9733-1bf21d9b3193.jpg)
-2-3. 의존(Dependecy)
-2-4. 연관(Association)
-2-5. 집합(Aggregation)
-2-6. 합성(Composition)
-
+2-3. 의존(Dependecy)  
+2-4. 연관(Association)  
+2-5. 집합(Aggregation)  
+2-6. 합성(Composition)  
+  
 ## 3. 참고문헌 & 출처   
