@@ -160,3 +160,8 @@ public class Order {
 2-6. 합성(Composition)  
   
 ## 3. 참고문헌 & 출처   
+UML과 JAVA로 배우는 객체지향설계 및 구현(인피니티북스)  
+
+https://gmlwjd9405.github.io/2018/07/04/class-diagram.html
+https://m.blog.naver.com/PostView.nhn?blogId=ljh0326s&logNo=221002118528&proxyReferer=https%3A%2F%2Fwww.google.com%2F
+http://www.nextree.co.kr/p6753/
