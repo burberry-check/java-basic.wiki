@@ -109,12 +109,19 @@ public class Shirt {
 
 ### 추상클래스 와 추상메서드
 **`<<abstarct>>`** 스테레오타입 표기와 이텔릭체로 클래스명,메서드명에 표기한다  
-![abstarct](https://user-images.githubusercontent.com/7065267/67288591-393f9800-f518-11e9-94eb-4451f104c0ff.jpg)
+![abstarct](https://user-images.githubusercontent.com/7065267/67291309-50808480-f51c-11e9-8a74-f3f31c68b532.jpg)
+
 
 
 
   
 
 ## 2. 연관관계   
+2-1. 일반화(Generalization)  
+자식클래스가 부모클래스를 상속받은 구조경우 아래와 같은 일반화 관계가 된다.
+자바에서의 상속은 다중상속을 지원하지 않기때문에 필요시 인터페이스를 같이 구현해한다.
+추상클래스의 경우 클래스상속과 동일하게 표시한다.   
+![extends](https://user-images.githubusercontent.com/7065267/67290299-e1566080-f51a-11e9-8261-7dac35ff41ef.jpg)
+
 
 ## 3. 참고문헌 & 출처   
