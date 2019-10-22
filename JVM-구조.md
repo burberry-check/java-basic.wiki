@@ -51,6 +51,9 @@ new 연산자를 사용하여 객체를 동적으로 생성
 GC(Garbage Collector)를 통해서만 메모리 해제가 가능 
 Method 영역의 클래스 정보를 참고하여 인스턴스를 생성하는 곳 
 
+
+* 효율적으로 GC가 일어나기 위해 5개의 영역(eden, survivor1, survivor2, old, permanent)으로 나뉨 
+
 ### **4.3 Stack Area**
 
 Method 가 호출될 때마다 Stack Frame 이라는 데이터 영역이 생성하여 구성 
@@ -60,3 +63,44 @@ Method 의 정보, Local Valuable, Argument 등의 연산 중 발생되는 임�
 실행중인 각 Thread 는 별도의 PC Register 를 가지며, 명령이 실행되면 현재 실행중인 명령의 주소를 유지
 
 ### **4.5 Native Method Stack**
+
+자바 외 언어로 작성된 네이티브 코드를 위한 메모리 영역이다. 
+
+보통 C/C++등의 코드를 수행하기 위한 스택이다. (JNI) 
+
+
+
+***
+
+
+## GC(Garbage Collector)가 일어나는 과정 
+
+GC는 Minor GC, Major GC 로 나뉜다. 
+
+- Minor Gc: New 영역에서 일어나는 GC
+
+1. 최초 객체 생성 -> Eden 영역에 생성
+2. Eden 영역에 객체가 가득차면 첫번째 GC 발생
+3. survivor1 영역에 Eden 영역의 메모리 복사 후 survivor1 영역을 제외한 다른영역의 객체 제거
+4. Eden, survivor1 영역에 가득차면 객체중에 참조되고 있는 객체가 있는지 검사
+5. 참조되고 있는 객체만 survivor2에 영역에 복사
+6. survivor2 영역을 제외한 다른 영역 객체 제거
+7. 위 과정중 일정 횟수이상 참조되고 있는 객체들을 survivor2에서 Old영역으로 이동
+
+> 위 과정을 계속 반복, survivor2영역까지 꽉차기 전에 계속해서 Old영역으로 비움
+
+
+
+
+- Major GC(Full GC) : Old 영역에서 일어나는 GC
+1. Old 영역에 있는 모든 객체들을 검사하며 참조되고 있는지 확인한다.
+2. 참조되지 않은 객체들을 모아 한 번에 제거한다.
+- Minor GC보다 시간이 훨씬 많이 걸리고 실행중에 GC를 제외한 모든 쓰레드가 중지한다.
+
+Heap 메모리 영역에 중간중간 구멍(제거되고 빈 메모리 공간)이 생기는데 이 부분을 없애기 위해 재구성을 하게 된다. (디스크 조각모음처럼 조각난 메모리를 정리함)
+따라서 메모리를 옮기고 있는데 다른 쓰레드가 메모리를 사용해버리면 안되기 때문에 모든 쓰레드가 정지
+
+
+
+참고 
+https://jeong-pro.tistory.com/148
