@@ -159,7 +159,7 @@ public class Order {
 
 2-6. 합성(Composition)  
 ## 3. 최종 샘플  
-코드도 git 레파지토리에 push 되어있음  
+패션피플이 드레스룸에 가서, 옷을입고, 거울보고 일련의 과정을 담았다.
 ![Sample](https://user-images.githubusercontent.com/7065267/67305312-19b46980-f530-11e9-97be-003e4835a0bc.jpg)  
   
 ## 4. 참고문헌 & 출처   
