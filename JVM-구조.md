@@ -48,11 +48,11 @@ class interface method field static valuable byte code 등을 보관
 ![heap Area](https://user-images.githubusercontent.com/40424153/67309482-e923fe00-f536-11e9-98f3-5afd9fe1f848.png)
 
 동적으로 할당하여 사용하는 메모리 영역 
-new 연산자를 사용하여 객체를 동적으로 생성 
-> Method Area에 로드된 클래스만 생성 가능 
-여러 Thread가 공유 
-GC(Garbage Collector)를 통해서만 메모리 해제가 가능 
-Method 영역의 클래스 정보를 참고하여 인스턴스를 생성하는 곳 
+new 연산자를 사용하여 객체를 동적으로 생성  
+> Method Area에 로드된 클래스만 생성 가능  
+여러 Thread가 공유  
+GC(Garbage Collector)를 통해서만 메모리 해제가 가능  
+Method 영역의 클래스 정보를 참고하여 인스턴스를 생성하는 곳 . 
 
 
 * 효율적으로 GC가 일어나기 위해 5개의 영역(eden, survivor1, survivor2, old, permanent)으로 나뉨 
@@ -61,6 +61,10 @@ Method 영역의 클래스 정보를 참고하여 인스턴스를 생성하는 �
 
 Method 가 호출될 때마다 Stack Frame 이라는 데이터 영역이 생성하여 구성 
 Method 의 정보, Local Valuable, Argument 등의 연산 중 발생되는 임시 데이터 등이 저장 
+
+ex) 클래스 Ori o = new Ori(); 라는 소스를 작성했다면 인스턴스 변수 Ori o는 스택영역에, Ori 인스턴스는 힙 영역에 생성된다.  
+스택영역에 생성된 o의값으로 힙영역의 주소값을 가지고 있다. 다시말하자면 스택 영역에 생성된 p가 힙 영역에 생성된 객체를 참조하고 있는 것  
+ 
 
 ### **4.4 PC Register**
 실행중인 각 Thread 는 별도의 PC Register 를 가지며, 명령이 실행되면 현재 실행중인 명령의 주소를 유지
