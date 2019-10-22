@@ -143,7 +143,7 @@ public class Shirt {
 2-4. 연관(Association)  
 연관관계는 클래스들 간에 요구하는 행위를 사용하는 관계를 의미
 의존관계와는 객체의 전역변수에서 선언되어 오랫동안 참조될 수 있다는 차이점이 있다.
-![assocication](https://user-images.githubusercontent.com/7065267/67303481-7eba9000-f52d-11e9-87d0-ff66958cb793.jpg)  
+![assocication](https://user-images.githubusercontent.com/7065267/67303982-2932b300-f52e-11e9-8890-12d628083699.jpg)  
 
 ~~~
 public class Order {
@@ -155,8 +155,8 @@ public class Order {
 }
 ~~~
 
-
 2-5. 집합(Aggregation)  
+
 2-6. 합성(Composition)  
   
 ## 3. 참고문헌 & 출처   
