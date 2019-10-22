@@ -128,6 +128,30 @@ public class Shirt {
 ![Realization](https://user-images.githubusercontent.com/7065267/67292433-f4b6fb00-f51d-11e9-9733-1bf21d9b3193.jpg)  
 2-3. 의존(Dependecy)  
 2-4. 연관(Association)  
+연관관계는 클래스들 간에 요구하는 행위를 사용하는 관계를 의미  
+![assocication](https://user-images.githubusercontent.com/7065267/67299391-968f1580-f527-11e9-9ff0-e5b46d1afb55.jpg)  
+다음을 코드로 나타내면  아래와 같다  
+~~~
+public class Order {
+   private String orderId;
+   public void process(String orderId){
+       Cart cart = new Cart();
+       Product[] product = cart.getItem(orderId);
+   }
+}
+~~~
+
+`선언하는곳이 클래스 속성(필드)로 들어가는경우 포함관계가 될 수 있다.`
+
+~~~
+public class Order {
+   private String orderId;
+   private Cart cart;
+   public void process(String orderId){
+     ...
+   }
+}
+~~~
 2-5. 집합(Aggregation)  
 2-6. 합성(Composition)  
   
