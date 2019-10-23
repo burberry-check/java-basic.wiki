@@ -175,8 +175,27 @@ public class DressRoom implements Room<Clothes> {
 2-6. 합성(Composition)  
 합성 연관관계의 경우 전역변수를 선언하고 메서드나 생성자안에서 객체를 생성하는 하는 경우 이다.
 집약관계와 마찬가지로 전체'와 '부분'의 관계이며, 전체'에 해당하는 클래스를 마름모 화살표로 가리켜서 표시한다
-전체 객체가 메모리에서 사라지면 부분객체도 같이 사라진다.
+전체 객체가 메모리에서 사라지면 부분객체도 같이 사라진다.  
+![composition](https://user-images.githubusercontent.com/7065267/67344822-e3004280-f573-11e9-957f-89da72fb3df5.jpg)  
+~~~
+public class DressRoom implements Room<Clothes> {
+    private Shirt checkShirt;
+    private Jean blackJean;
 
+    public DressRoom() {
+        checkShirt = new Shirt("체크셔츠");
+        checkShirt.setCheck(true);
+        checkShirt.setColor("빨강색 + 파랑색");
+        checkShirt.setSize(100);
+        checkShirt.setMaterial("코튼");
+        blackJean = new Jean("블랙진");
+        blackJean.setColor("검은색");
+        blackJean.setSize(30);
+        blackJean.setMaterial("데님");
+    }
+    ...
+}
+~~~
 ## 3. 최종 샘플  
 패션피플이 드레스룸에 가서, 옷을입고, 거울보고 일련의 과정을 담았다.
 ![Sample](https://user-images.githubusercontent.com/7065267/67305312-19b46980-f530-11e9-97be-003e4835a0bc.jpg)  
