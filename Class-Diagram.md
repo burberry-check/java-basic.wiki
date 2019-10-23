@@ -214,10 +214,12 @@ public class DressRoom implements Room<Clothes> {
 패션피플이 드레스룸에 가서, 옷을입고, 거울보고 일련의 과정을 담았다.
 ![Sample](https://user-images.githubusercontent.com/7065267/67305312-19b46980-f530-11e9-97be-003e4835a0bc.jpg)  
   
-## 4. 참고문헌 & 블로그  
+## 4. 참고문헌 & 블로그 & tool  
 UML과 JAVA로 배우는 객체지향설계 및 구현(인피니티북스)  
 
 https://gmlwjd9405.github.io/2018/07/04/class-diagram.html  
 https://m.blog.naver.com/PostView.nhn?blogId=ljh0326s&logNo=221002118528&proxyReferer=https%3A%2F%2Fwww.google.com%2F  
 http://www.nextree.co.kr/p6753/  
 https://stcit.tistory.com/10
+
+staruml2
