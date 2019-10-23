@@ -55,9 +55,9 @@ class Main{
         //인스턴스 생성
         FighterToy toy1 = new FighterToy(50);
         //인스턴스 생성 한번 더
-        FighterToy2 toy2 = new FighterToy(100);
+        FighterToy toy2 = new FighterToy(100);
         //객체를 담을 공간 생선
-        FighterToy3 toy3;
+        FighterToy toy3;
         //인스턴스 생성
         toy3 = new FighterToy(120);
     }
@@ -124,13 +124,14 @@ int Sum(int x, int y){
 
 ```java
 class Main{
-    public static void main(String[] args){
         static A_Method(){
             B_Method();
         }
         static B_Method(){
             System.out.println("Masung's Day");
         }
+        public static void main(String[] args){
+            A_Method();
     }
 }
 
@@ -150,7 +151,7 @@ class Main{
 ```java
     class DataStore{
         String data;
-        DataStore(int data){
+        DataStore(String data){
             this.data = data;
         }
     }
