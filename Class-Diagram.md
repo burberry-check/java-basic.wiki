@@ -145,7 +145,6 @@ public class Shirt {
 의존관계와는 객체의 전역변수에서 선언되어 오랫동안 참조될 수 있다는 차이점이 있다.
 연관관계에서 표기는 실선으로 하고 참조를 하고있는 방향으로 화살표로 표기를 하기도 한다.
 연관은 양방향 연관이 있을 수 있고 단방향 연관이 있을 수 있다.
-추가적으로 인스턴스 개수를 표현도 가능하다.
 ![Association](https://user-images.githubusercontent.com/7065267/67345275-72f2bc00-f575-11e9-84ca-f43e4c37ad2a.jpg)  
 ~~~
 public class Order {
@@ -154,7 +153,7 @@ public class Order {
 }
 ~~~  
   
-인스턴스 개수에 대한 일대다, 다대다 표현이 가능하다   
+참조 개수에 대한 일대다, 다대다 표현이 가능하다   
 
 |표기(Multiplicity)|설명  |
 |--|--|
