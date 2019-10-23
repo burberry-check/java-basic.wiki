@@ -165,7 +165,7 @@ public class Order {
 |  1,2,6|1 또는 2또는 6  |
   
 ![Association2](https://user-images.githubusercontent.com/7065267/67346148-b7cc2200-f578-11e9-9982-9134fa023979.jpg)  
-_Order 클래스 Cart객체를 0이상 연관_
+_Order 클래스 Cart클래스 객체를 0이상 연관_
 
 2-5. 집약(Aggregation)  
 연관관계를 좀더 상세하게 표현하면 집약연관과 합성연관 표기가 가능하다.
