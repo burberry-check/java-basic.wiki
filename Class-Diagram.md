@@ -142,7 +142,7 @@ public class Shirt {
 ~~~
 2-4. 연관(Association)  
 연관관계는 클래스들 간에 요구하는 행위를 사용하는 관계를 의미
-의존관계와는 객체의 전역변수에서 선언되어 오랫동안 참조될 수 있다는 차이점이 있다.
+의존관계와는 객체의 전역변수에서 선언되어 오랫동안 참조될 수 있다는 차이점이 있다.  
 ![assocication](https://user-images.githubusercontent.com/7065267/67303982-2932b300-f52e-11e9-8890-12d628083699.jpg)  
 
 ~~~
@@ -156,7 +156,20 @@ public class Order {
 연관관계를 좀더 상세하게 표현하면 집합연관과 합성연관 표기가 가능하다.
 집약 연관의 경우 전역변수를 선언하고 메서드나 생성자를 통한 객체를 주입받아 객체를 공유할 수 있다.
 집약관계는 전체'와 '부분'의 관계이며, '전체'에 해당하는 클래스를 빈 마름모 화살표로 가리켜서 표시한다
-전체와 부분은 메모리에 별도로 관리되므로 전체가 사라져도 부분객체는 사라지지않는다.
+전체와 부분은 메모리에 별도로 관리되므로 전체가 사라져도 부분객체는 사라지지않는다.  
+![aggreagation](https://user-images.githubusercontent.com/7065267/67344371-dcbd9680-f572-11e9-944a-87a8928ebf90.jpg)  
+~~~
+public class DressRoom implements Room<Clothes> {
+    private Shirt checkShirt;
+    private Jean blackJean;
+
+    public DressRoom(Shirt checkShirt, Jean blackJean) {
+        this.checkShirt = checkShirt;
+        this.blackJean = blackJea
+    }
+   ...
+}
+~~~
 
 
 2-6. 합성(Composition)  
