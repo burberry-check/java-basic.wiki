@@ -117,13 +117,13 @@ public class Shirt {
   
 
 ## 2. 관계   
-2-1. 일반화(Generalization)  
+**2-1. 일반화(Generalization)**  
 자식클래스가 부모클래스를 상속받은 구조경우 아래와 같은 일반화 관계가 된다.
 자바에서의 상속은 다중상속을 지원하지 않기때문에 필요시 인터페이스를 같이 구현해한다.
 추상클래스의 경우 클래스상속과 동일하게 표시한다.   
 ![extends](https://user-images.githubusercontent.com/7065267/67290299-e1566080-f51a-11e9-8261-7dac35ff41ef.jpg)
 
-2-2. 실체화(Realization)  
+**2-2. 실체화(Realization)**  
 인터페이스는 기본적으로 기능이 미구현 되어있다 인터페이스를 implements 하는 클래스는 해당 명세를 실체화 하는 관계가된다.  
 ![Realization](https://user-images.githubusercontent.com/7065267/67292433-f4b6fb00-f51d-11e9-9733-1bf21d9b3193.jpg)  
 2-3. 의존(Dependecy)  
@@ -140,7 +140,7 @@ public class Shirt {
         Thread.sleep(1000);
     }
 ~~~
-2-4. 연관(Association)  
+**2-4. 연관(Association)**  
 연관관계는 클래스들 간에 요구하는 행위를 사용하는 관계를 의미
 의존관계와는 객체의 전역변수에서 선언되어 오랫동안 참조될 수 있다는 차이점이 있다.
 연관관계에서 표기는 실선으로 하고 참조를 하고있는 방향으로 화살표로 표기를 하기도 한다.
@@ -166,7 +166,7 @@ public class Order {
 ![Association2](https://user-images.githubusercontent.com/7065267/67346148-b7cc2200-f578-11e9-9982-9134fa023979.jpg)  
 _Order 클래스 Cart클래스 객체를 0이상 연관_
 
-2-5. 집약(Aggregation)  
+**2-5. 집약(Aggregation)**  
 연관관계를 좀더 상세하게 표현하면 집약연관과 합성연관 표기가 가능하다.
 집약 연관의 경우 전역변수를 선언하고 메서드나 생성자를 통한 객체를 주입받아 객체를 공유할 수 있다.
 집약관계는 전체'와 '부분'의 관계이며, '전체'에 해당하는 클래스를 빈 마름모 화살표로 가리켜서 표시한다
@@ -186,7 +186,7 @@ public class DressRoom implements Room<Clothes> {
 ~~~
 
 
-2-6. 합성(Composition)  
+**2-6. 합성(Composition)**  
 합성 연관관계의 경우 전역변수를 선언하고 메서드나 생성자안에서 객체를 생성하는 하는 경우 이다.
 집약관계와 마찬가지로 전체'와 '부분'의 관계이며, 전체'에 해당하는 클래스를 마름모 화살표로 가리켜서 표시한다
 전체 객체가 메모리에서 사라지면 부분객체도 같이 사라진다.  
