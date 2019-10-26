@@ -6,6 +6,11 @@
   - [배열](https://github.com/burberry-check/java-basic/wiki/5%EC%9E%A5-%EB%B0%B0%EC%97%B4(%EC%99%80-String-class))
 ### 2주차
   - [객체지향 프로그래밍 I](https://github.com/burberry-check/java-basic/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-I)
+### 3주차
+  - 객체지향 프로그래밍 II
+     - 상속, 오버라이딩, package와 import
+     - 제어자, 다형성
+     - 추상클래스, 인터페이스
 ### 심화과정
   - [Class Diagram](https://github.com/burberry-check/java-basic/wiki/Class-Diagram)
   - [Java 컨벤션](https://github.com/burberry-check/java-basic/wiki/Conventions)
