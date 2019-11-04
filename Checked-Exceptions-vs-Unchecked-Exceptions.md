@@ -19,44 +19,24 @@
 ## 예외처리 방법
 
 1. 예외 복구<br/>
-//네트워크가 불안정할때 
-int maxretry = MAX_RETRY;  
-//maxretry-- 해서 0될때까지
-while(maxretry -- > 0) {  
-    try {
-        // 예외가 발생할 가능성이 있는 시도
-        return; // 작업성공시 리턴
-    }
-    catch (SomeException e) {
-        // 로그 출력. 일정시간 대기
-    } 
-    finally {
-        // 리소스 반납 및 정리 작업
-    }
-}
-throw new RetryFailedException(); // 최대 재시도 횟수를 넘기면 직접 예외 발생  
+![ex1](https://user-images.githubusercontent.com/26224180/68131552-9861cb80-ff60-11e9-82ae-e6d08dc0e942.jpeg)
 
-2.예외처리 회피<br/>
-public void add() throws SQLException {  
-    ... // 구현 로직
-}
+
+2. 예외처리 회피<br/>
+![ex2](https://user-images.githubusercontent.com/26224180/68131522-8e3fcd00-ff60-11e9-9701-ce5dd9c1eae9.jpeg)
 * 예외처리를 담당하지 않고, 호출한 쪽으로 예외를 던져버림
-
 * 간단해보이지만 신중하게 처리 요함
-
 * 무책임한 회피는 금지
+* 무작정 catch하고 무시하거나, throw해버리는 행위를 할 때는 더욱 신중
 
 3. 예외 전환<br/>
-catch(SQLException e) {  
-   ...
-   throw DuplicateUserIdException();
-}
+![ex3](https://user-images.githubusercontent.com/26224180/68131523-8e3fcd00-ff60-11e9-86a4-0da067ed6801.jpeg)
+
 * 예외를 잡아서 다른 예외를 던지는 것
 * 호출한 쪽에서 예외를 받아서 처리할 때 좀 더 명확하게 인지
 * Checked Exception 중 복구가 불가능한 예외가 잡혔다면 이를 Unchecked Exception으로 전환
 
-
-## 따라서 어떤 처리를 해야 하는지 모르더라도 무작정 catch하고 무시하거나, throw해버리는 행위를 할 때는 더욱 신중해야 할 것이다.
+### 신뢰를 줄 수 있는 개발자로 성장하기 위해서는 예외처리를 이해하고 효율적으로 적용할 수 있는 능력 필요
 
 # 예외처리 전략에대한 고민 
 ## 1. 에러인가 예외인가?
