@@ -38,6 +38,8 @@
 |처리여부|반드시 예외 처리|명시적 처리. 강제 안함|
 |예외 발생 시 트랜잭션 roll back |X|O |
 
+- [스프링 트랜잭션 롤백 처리 ↗](http://woowabros.github.io/experience/2019/01/29/exception-in-transaction.html)
+
 ## 구문 try-catch-finally
 try { <br>
       // 예외 발생 가능성 있는 구문<br>
