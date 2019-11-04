@@ -12,6 +12,8 @@
      - [제어자, 다형성](https://github.com/burberry-check/java-basic/wiki/%EC%A0%9C%EC%96%B4%EC%9E%90,-%EB%8B%A4%ED%98%95%EC%84%B1)
      - [추상클래스, 인터페이스](https://github.com/burberry-check/java-basic/wiki/%EC%B6%94%EC%83%81%ED%81%B4%EB%9E%98%EC%8A%A4,-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 ### 4주차
+  - [8장 Exception](https://github.com/burberry-check/java-basic/wiki/8%EC%9E%A5-Exception)
+  - [9장 java.lang패키지](https://github.com/burberry-check/java-basic/wiki/9%EC%9E%A5-java.lang-%ED%8C%A8%ED%82%A4%EC%A7%80)
   - [10장 날짜와 시간 & 형식화](https://github.com/burberry-check/java-basic/wiki/10%EC%9E%A5-%EB%82%A0%EC%A7%9C%EC%99%80-%EC%8B%9C%EA%B0%84-&-%ED%98%95%EC%8B%9D%ED%99%94-date,-time-and-formatting)
   - [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
 ### 심화과정
