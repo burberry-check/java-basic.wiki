@@ -38,7 +38,8 @@
 |처리여부|반드시 예외 처리|명시적 처리. 강제 안함|
 |예외 발생 시 트랜잭션 roll back |X|O |
 
-- [스프링 트랜잭션 롤백 처리 ↗](http://woowabros.github.io/experience/2019/01/29/exception-in-transaction.html)
+- [예외 트랜잭션 롤백 테스트 by우아한형제들 ↗](http://woowabros.github.io/experience/2019/01/29/exception-in-transaction.html)
+- [checked @transaction rollback 처리 ↗](https://stackoverflow.com/questions/7125837/why-does-transaction-roll-back-on-runtimeexception-but-not-sqlexception)
 
 ## 구문 try-catch-finally
 try { <br>
