@@ -29,7 +29,7 @@
 
 ## 예외 계층 구조 
 
-![ex_001](../../../assets/images/note/java/ex_001.png)
+![ex_001](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_001.png)
 
 ||checked Ex|unchecked Ex|
 |-----|-----|------|
@@ -79,7 +79,7 @@ getMessage() :
 > 멀티 catch 블록에서 매개변수로 전달받은 예외 객체는 묵시적으로 final 제어자! <br>
 > ∴ catch 블록 내에서 해당 매개변수에는 어떠한 값도 대입할 수 없다.
 
-![ex_002](../../../assets/images/note/java/ex_002.png)
+![ex_002](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_002.png)
 
 ## throw 
 ```
@@ -89,11 +89,11 @@ getMessage() :
       throw e;
 ```
 
-![ex_003](../../../assets/images/note/java/ex_003.png)
+![ex_003](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_003.png)
 
 - 메서드 예외<br>
 메서드의 throws에 명시하는 것은 예외를 처리하는것이 아니고 자신을 호출한 메서드에게 예외를 전달하여 처리를 떠맡기는 것이다. <br>
-![ex_004](../../../assets/images/note/java/ex_004.png)<br>
+![ex_004](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_004.png)<br>
 ★ fn2() - catch 구문의 throw 는 예외 되던지기(exception re-throwing)
 
 ## finally 
@@ -105,13 +105,13 @@ getMessage() :
 - JDK 1.7 부터 추가된 try-catch 문의 변형
 
 기존 finally 구문을 활용한 자원 해제 <br>
-![ex_005](../../../assets/images/note/java/ex_005.png)<br>
+![ex_005](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_005.png)<br>
 finally 블럭에서 예외 발생하면 try 블럭 예외는 무시됨<br>
 
 try-with-resources 사용
 - 중첩 가능(구분자 ; )<br>
 - try 블럭 괄호 안에 변수를 선언하는 것도 가능하며, 선언된 변수는 try 블럭 내에서만 사용 가능. <br>
-![ex_006](../../../assets/images/note/java/ex_006.png)<br>
+![ex_006](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_006.png)<br>
 
 >
 > ```
@@ -127,7 +127,7 @@ try-with-resources 사용
 try-catch 문을 사용했다면 먼저 발생한 WorkEx는 무시되고 CloseEx 만 출력됐겠지만
 Suppressed 머릿말과 함께 억제된 예외 정보도 출력
 ```
-![ex_007](../../../assets/images/note/java/ex_007.png)<br>
+![ex_007](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/ex_007.png)<br>
 ★ Exception 클래스를 상속받아서 WorkEx, CloseEx와 같은 사용자정의 예외 생성 가능 
 
 ## 연결된 예외 chained exception
