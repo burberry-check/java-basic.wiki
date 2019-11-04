@@ -73,7 +73,7 @@ return newRetVal;<br>
 - join(), StringJoiner<br>
 JDK1.8 추가<br>
 split() 반대 작업 <br>
-![java_lang_001](../../../assets/images/note/java/java_lang_001.png)<br>
+![java_lang_001](https://github.com/hjur/jju_book/blob/gh-pages/src/assets/images/note/java/java_lang_001.png)<br>
 
 - [StringBuffer, StringJoiner 예제 ↗](https://futurecreator.github.io/2018/06/02/java-string-joiner/)
 - [StringBuffer, StringJoiner 성능 비교 ↗](https://data-traveler.tistory.com/22)
