@@ -168,6 +168,8 @@ TreeSet은 이진 검색 트리라는 자료구조의 형태로 데이터를 저
 - 검색 과 정렬에 유리하다.
 - 중복된 값을 저장하지 못한다.
 
+---
+
 ## HashMap, Hashtable
 
 HashMap과 Hashtable의 관계는 Vector와 ArrayLIst의 관계와 같아서 Hashtable보다는 새로운 버전인 HashMap을 사용할 것을 권장한다.
@@ -179,19 +181,19 @@ HashMap은 Map을 구현하였으므로 Map의 특징인 키와 값을 묶어서
 
 키는 저장된 값을 찾는데 사용되는 것이기 때문에 컬렉션 내에서 유일해야 한다. 즉, HashMap에 저장된 데이터를 하나의 키로 검색했을 때 결과가 하나이어야 한다.
 
-### TreeMap
+## TreeMap
 
 이진 검색 트리의 형태로 키와 값의 쌍으로 이루어진 데이터를 저장한다. 그래서 검색과 정렬에 적합한 컬렉션 클래스이다.
 
 검색에 관한한 대부분의 경우에서 HashMap이 TreeMap보다 더 뛰어나다. 다만 정렬이 필요한 경우에는 TreeMap을 사용하자.
 
-### Properties
+## Properties
 
 Hashtable을 상속받아 구현한 것으로 Hashtable은 키와 값을 저장하는데 비해 Properties는 (String, String)의 형태로 저장하는 보다 단순화된 컬렉션 클래스이다.
 
 주로 어플리케이션의 환경설정과 관련된 속성을 저장하느넫 사용되며 데이터를 파일로부터 읽고 쓰는 편리한 기능을 제공한다.
 
-### Collections
+## Collections
 
 1. 컬렉션의 동기화
 2. 변경불가 컬렉션
