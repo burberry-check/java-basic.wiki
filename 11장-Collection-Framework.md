@@ -8,7 +8,9 @@ JDK1.2 이후부터 등장하여 다양한 종류의 컬렉션 클래스가 추�
 
 핵심 인터페이스로 3개의 인터페이스를 정의하였다. List, Set, Map이다. List와 Set을 뽑아 Collection 인터페이스로 정의할 수 있었지만 Map은 이들과 전혀 다른 형태로 컬렉션으로 이루어 상위에 포함되지 못했다.
 
-![3 framework](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyuF82GU33u6qx3zLpmJPYSPuxaHjgjc_U_tUAZ4o-Rugj8u_V&s)
+## 3가지 형태의 인터페이스
+
+![3 framework](https://1.bp.blogspot.com/-uarJzYtW7Ho/VXRgq-suh5I/AAAAAAAAC8U/GB8MqbvYgpU/w1200-h630-p-k-no-nu/Difference%2Bbetween%2BSet%252C%2BList%2Band%2BMap%2Bin%2BJava.jpg)
 
 ### List
 
@@ -50,7 +52,9 @@ List 인터페이스는 **중복을 허용**하면서 **저장순서가 유지**
 
 키와 값을 하나의 쌍으로 묶어서 저장하고 키는 중복될 수 없지만 값은 중복을 허용하는 인터페이스
 
-### ArrayList
+---
+
+## ArrayList
 
 ArrayList는 컬렉션 프레임웍에서 가장 많이 사용되는 컬렉션 클래스일 것이다. 이 ArrayList는 List 인터페이스를 구현하기 때문에 데이터의 저장 순서가 유지되고 중복을 허용한다는 특징을 갖는다.
 
@@ -62,7 +66,7 @@ ArrayList는 Object 배열을 이용해서 데이터를 순차적으로 저장�
 
 중간에 위치한 객체를 추가하거나 삭제 시 부분을 삭제 했다가 복사하는 방식으로 동작하기에 데이터의 개수가 많을 수록 작업 시간이 오래 걸린다.
 
-### LinkedList
+## LinkedList
 
 배열은 가장 기본적인 형태의 자료구조로 구조가 간단하며 **사용하기 쉽고** **데이터를 읽어 오는데 걸리는 시간이 가장 빠르다**는 장점을 가지고 있지만 다음과 같은 단점도 있다.
 
@@ -87,7 +91,7 @@ Linked List는 단방향이기 때문에 다음 요소 접근에 비해 이전 �
 | ArrayList  | 빠르다 | 느리다     | 순차적인 추가 삭제는 더 빠름, 비효율적인 메모리 사용 |
 | LinkedList | 느리다 | 빠르다     | 데이터가 많을수록 접근성이 떨어진다.                 |
 
-### Stack vs Queue
+## Stack vs Queue
 
 스택은 LIFO, 큐는 FIFO 구조이다.
 
@@ -99,15 +103,15 @@ Linked List는 단방향이기 때문에 다음 요소 접근에 비해 이전 �
 
 큐의 활용 - 최근 사용문서, 인쇄 작업 대기목록, 버퍼
 
-#### 우선순위 큐
+### 우선순위 큐
 
 저장한 순서에 관계없이 우선순위가 높은 것부터 꺼내게 된다는 특징이 있다. 그리고 null은 저장할 수 없다. 우선순위큐는 저장 공간을 배열을 상요하며, 각 요소를 '힙'이라는 자료구조의 형태로 저장된다. 힙은 이진 트리의 한 종류로 가장 큰 값이나 가장 작은 값을 빠르게 찾을 수 있다는 특징이 있다.
 
-### Iterator, ListIterator, Enumeration
+## Iterator, ListIterator, Enumeration
 
 모두 컬렉션에 저장된 요소를 접근하는데 사용되는 인터페이스이다. Enumeration은 Iterator의 구버전이고, ListIterator는 Iterator의 기능을 향상 시킨 것이다.
 
-#### Iterator
+### Iterator
 
 컬렉션 프레임웍에서는 컬렉션에 저장된 요소들을 읽어오는 방법을 표준화하였다. 컬렉션에 저장된 각 요소에 접근하는 기능을 가진 Iterator 인터페이스를 정의하고, Collection 인터페이스에는 Iterator를 반환하는 iterator()를 정의하고 있다. 컬렉션 클래스에 대해 iterator를 호출하여 Iterator를 얻은 다음 반복문, 주로 while문을 사용해서 컬렉션 클래스의 요소들을 읽어 올 수 있다.
 
@@ -115,7 +119,7 @@ Iterator를 이용해서 컬렉션의 요소를 읽어오는 방법을 표준화
 
 Enumeration은 Iterator 구버전이다. 이왕이면 Iterator을 사용하자. ListIterator는 Iterator를 상속받아서 기능을 추가한 것으로, 컬렉션의 요소에 접근할 때 Iterator는 단방향으로만 이동할 수 있는 데 반해 ListIterator는 양방향 이동이 가능하다.
 
-### Arrays
+## Arrays
 
 Arrays 클래스에는 배열을 다루는 데 유용한 메서드가 정의되어 있다. 같은 기능의 메서드가 배열의 타입만 다르게 오버로딩되어 있어서 많아 보이지만, 실제로는 그리 많지 않다.
 
@@ -131,7 +135,7 @@ Arrays 클래스에는 배열을 다루는 데 유용한 메서드가 정의되�
 
 그외 - parallel로 시작하는 메서드는 여러 쓰레드가 작업을 나누어 처리하도록 하고, spliterator는 여러 쓰레드가 처리할 수 있게 하나의 작업을 여러 작업으로 나누는 Spliterator를 반환하며 stream은 컬렉션을 스트림으로 변환한다.
 
-### Comparator, Comparable
+## Comparator, Comparable
 
 Arrays.sort를 호출하면 컴퓨터가 알아서 배열을 정리하는 것 처럼 보였지만 사실은 Character클래스의 Comparable의 구현에 의해 정렬되었던 것이다. Comparator와 comparable은 모두 인터페이스로 컬렉션을 정렬하는데 필요한 메서드를 정의하고 있으며, Comparable을 구현하고 있는 클래스들은 같은 타입의 인스턴스끼리 서로 비교할 수 있는 클래스들, 등으로 구현되어 있다.
 
@@ -139,13 +143,16 @@ Comparable : 기존 정렬 기준을 구현하는데 사용
 
 Comparator : 기본 정렬 기준 외에 다른 기준으로 정렬하고자 할 때 사용
 
-### HashSet
+---
+set 인터페이스
+
+## HashSet
 
 HashSet은 Set인터페이스를 구현한 가장 대표적인 컬렉션이며, Set 인터페이스의 특징대로 **HashSet은 중복된 요소를 저장하지 않는다.**
 
 HashSet에 새로운 요소를 추가할 때는 add 메서드나 addAll 메서드를 사용하는데, 만일 HashSet에 이미 저장되어 있는 요소와 중복된 요소를 추가하고자 한다면 이 메서드들은 false를 반환함으로써 중복된 요소이기 때문에 **추가에 실패했다는 것을 알린다.**
 
-### TreeSet
+## TreeSet
 
 TreeSet은 이진 검색 트리라는 자료구조의 형태로 데이터를 저장하는 컬렉션 클래스이다. 이진 검색 트리는 정렬, 검색, 범위검색에 높은 성능을 보이는 자료구조이며 TreeSet은 이진 검색 트리의 성능을 향상시킨 레드-블랙 트리로 구현되어있다.
 
@@ -161,7 +168,7 @@ TreeSet은 이진 검색 트리라는 자료구조의 형태로 데이터를 저
 - 검색 과 정렬에 유리하다.
 - 중복된 값을 저장하지 못한다.
 
-### HashMap, Hashtable
+## HashMap, Hashtable
 
 HashMap과 Hashtable의 관계는 Vector와 ArrayLIst의 관계와 같아서 Hashtable보다는 새로운 버전인 HashMap을 사용할 것을 권장한다.
 
