@@ -15,9 +15,9 @@
   - [8장 Exception](https://github.com/burberry-check/java-basic/wiki/8%EC%9E%A5-Exception)
   - [9장 java.lang패키지](https://github.com/burberry-check/java-basic/wiki/9%EC%9E%A5-java.lang-%ED%8C%A8%ED%82%A4%EC%A7%80)
   - [10장 날짜와 시간 & 형식화](https://github.com/burberry-check/java-basic/wiki/10%EC%9E%A5-%EB%82%A0%EC%A7%9C%EC%99%80-%EC%8B%9C%EA%B0%84-&-%ED%98%95%EC%8B%9D%ED%99%94-date,-time-and-formatting)
-  - [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
 ### 5주차
 - [11장 Collection Framework](https://github.com/burberry-check/java-basic/wiki/11%EC%9E%A5-Collection-Framework)
+- [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
 
 ### 심화과정
   - [객체지향 프로그래밍 활용](https://github.com/burberry-check/java-basic/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%99%9C%EC%9A%A9)
