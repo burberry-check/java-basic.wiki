@@ -26,5 +26,4 @@
   - [JVM 구조](https://github.com/burberry-check/java-basic/wiki/JVM-%EA%B5%AC%EC%A1%B0)
   - [Boxing & Unboxing](https://github.com/burberry-check/java-basic/wiki/Boxing-&-Unboxing)
   - [문자열 연결 연산자 vs StringBuilder](https://github.com/burberry-check/java-basic/wiki/%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%97%B0%EA%B2%B0-%EC%97%B0%EC%82%B0%EC%9E%90-vs-StringBuilder)
-  - [디자인패턴] [https://github.com/burberry-check/java-basic/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4](디자인패턴)
-
+  - [디자인패턴](https://github.com/burberry-check/java-basic/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
