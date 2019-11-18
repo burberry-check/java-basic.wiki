@@ -18,6 +18,7 @@
 ### 5주차
 - [11장 Collection Framework](https://github.com/burberry-check/java-basic/wiki/11%EC%9E%A5-Collection-Framework)
 - [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
+### 6주차
 - [13장 쓰레드](https://github.com/burberry-check/java-basic/wiki/13%EC%9E%A5-%EC%93%B0%EB%A0%88%EB%93%9C)
 
 ### 심화과정
