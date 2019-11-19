@@ -20,7 +20,7 @@
 - [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
 ### 6주차
 - [13장 쓰레드](https://github.com/burberry-check/java-basic/wiki/13%EC%9E%A5-%EC%93%B0%EB%A0%88%EB%93%9C)
-
+- [13장 람다와 스트림](https://github.com/burberry-check/java-basic/wiki/14%EC%9E%A5-%EB%9E%8C%EB%8B%A4%EC%99%80-%EC%8A%A4%ED%8A%B8%EB%A6%BC)
 ### 심화과정
   - [객체지향 프로그래밍 활용](https://github.com/burberry-check/java-basic/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%ED%99%9C%EC%9A%A9)
   - [Class Diagram](https://github.com/burberry-check/java-basic/wiki/Class-Diagram)
