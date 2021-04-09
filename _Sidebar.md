@@ -17,7 +17,7 @@
   - [10장 날짜와 시간 & 형식화](https://github.com/burberry-check/java-basic/wiki/10%EC%9E%A5-%EB%82%A0%EC%A7%9C%EC%99%80-%EC%8B%9C%EA%B0%84-&-%ED%98%95%EC%8B%9D%ED%99%94-date,-time-and-formatting)
 ### 5주차
 - [11장 Collection Framework](https://github.com/burberry-check/java-basic/wiki/11%EC%9E%A5-Collection-Framework)
-- [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95)
+- [12장 지네릭스 & 열거형](https://github.com/burberry-check/java-basic/wiki/12%EC%9E%A5-%EC%A7%80%EB%84%A4%EB%A6%AD%EC%8A%A4-&-%EC%97%B4%EA%B1%B0%ED%98%95-&-%EC%95%A0%EB%84%88%ED%85%8C%EC%9D%B4%EC%85%98)
 ### 6주차
 - [13장 쓰레드](https://github.com/burberry-check/java-basic/wiki/13%EC%9E%A5-%EC%93%B0%EB%A0%88%EB%93%9C)
 - [14장 람다와 스트림](https://github.com/burberry-check/java-basic/wiki/14%EC%9E%A5-%EB%9E%8C%EB%8B%A4%EC%99%80-%EC%8A%A4%ED%8A%B8%EB%A6%BC)
